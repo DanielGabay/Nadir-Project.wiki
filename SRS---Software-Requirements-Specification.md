@@ -1,5 +1,5 @@
-[![1.jpg](https://i.postimg.cc/ydz41YBB/1.jpg)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/1.JPG)
-[![2.jpg](https://i.postimg.cc/xdMh4DmZ/2.jpg)](https://postimg.cc/d7Q5hf4R)
-[![3.jpg](https://i.postimg.cc/xdMh4DmZ/2.jpg)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/3.JPG)
+[![1.jpg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/1.JPG)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/1.JPG)
+[![2.jpg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/2.JPG)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/2.JPG)
+[![3.jpg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/3.JPG)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/3.JPG)
 [![4.jpg](https://i.postimg.cc/xdMh4DmZ/2.jpg)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/4.JPG)
 [![5.jpg](https://i.postimg.cc/xdMh4DmZ/2.jpg)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/5.JPG)
