@@ -13,7 +13,7 @@
 | Update member | This use case describes how the user can update the information about a particular member. |
 | add Financial billing | This use case describes how the user can add a Personal payment or a group payment. |
 | payment tracking | This use case describes how the user can track a payment of a particular member |
-| display members list | shachar yeled kaka |
+| display members list |This use case describes how the user view a member list of all the members or from a chosen group |
 
 
 ## 2. Architecture Diagrams
