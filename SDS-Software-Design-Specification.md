@@ -16,15 +16,17 @@ hi
 | display members list |This use case describes how the user view a member list of all the members or from a chosen group |
 
 
-## 2. Architecture Diagrams
+## 2. Hebetai Tichun
+
+### **Architecture Diagrams**
 [![ArchitectureDiagrams.jpeg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/ArchitectureDiagrams.jpeg)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/ArchitectureDiagrams.jpeg)
 
-## 3. Class Diagrams
+### **Class Diagrams**
 [![classDiag.jpg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/classDiag.jpg)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/classDiag.jpg)
 
-## 4. Persistence
+## 3. Persistence
 hi
 
-## 5. Risk Management
+## 4. Risk Management
 [![riskTable1.JPG](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable1.JPG)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable1.JPG)
 [![riskTable2.JPG](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable2.JPG)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable2.JPG)
