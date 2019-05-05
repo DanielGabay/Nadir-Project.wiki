@@ -1,0 +1,30 @@
+## 1. Main Product Features & Use Cases
+
+### **Introduction Document Goals**
+
+
+### **Use Cases**
+
+| Use Case       | Description|
+| ------------- |:-------------| 
+| login| When the application starts, the Welcome screen will appear, which will include entering a user name, password and login button that will lead to the login screen.|
+| add member | This use case describes how the user filling the information about the new member to add. |
+| Search member | This use case describes how the user will search the members from the member list|
+| Update member | This use case describes how the user can update the information about a particular member. |
+| add Financial billing | This use case describes how the user can add a Personal payment or a group payment. |
+| payment tracking | This use case describes how the user can track a payment of a particular member |
+| display members list | shachar yeled kaka |
+
+
+## 2. Architecture Diagrams
+[![ArchitectureDiagrams.jpeg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/ArchitectureDiagrams.jpeg)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/ArchitectureDiagrams.jpeg)
+
+## 3. Class Diagrams
+[![classDiag.jpg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/classDiag.jpg)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/classDiag.jpg)
+
+## 4. Persistence
+hi
+
+## 5. Risk Management
+[![riskTable1.JPG](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable1.JPG)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable1.JPG)
+[![riskTable2.JPG](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable2.JPG)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable2.JPG)
