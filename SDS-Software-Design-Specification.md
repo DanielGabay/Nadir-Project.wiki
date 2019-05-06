@@ -10,7 +10,7 @@ The goal of the SDS page is:
 ### **Use Cases**
 
 | Use Case       | Description|
-| ------------- |:-------------| 
+| --------------------- |:--------------| 
 | login| When the application starts, the Welcome screen will appear, which will include entering a user name, password and login button that will lead to the login screen.|
 | add member | This use case describes how the user filling the information about the new member to add. |
 | Search member | This use case describes how the user will search the members from the member list|
