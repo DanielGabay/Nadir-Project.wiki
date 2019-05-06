@@ -25,7 +25,13 @@ hi
 [![classDiag.jpg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/classDiag.jpg)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/classDiag.jpg)
 
 ## 3. Persistence
+All the data will be saved on Firebase Database. Data store structure: 
+* /Groups/  will store the name of a Group with details about it.
+* /Members/ - will store all the Memebers in the program.
 
+For each member we save:
+* Required: First Name, Last Name, Phone Number
+* Optional: Date of Birth, Group, Parent Phone Number, School, Youth Movement, Grade, Financial Monitoring, Comments, Another Education
 
 ## 4. Risk Management
 [![riskTable1.JPG](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable1.JPG)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable1.JPG)
