@@ -30,12 +30,15 @@ The goal of the SDS page is:
 
 ## 3. Persistence
 All the data will be saved on Firebase Database. Data store structure: 
-* /Groups/  will store the name of a Group with details about it.
-* /Members/ - will store all the Memebers in the program.
+* /Groups/  stores the name of each Group with details about it.
+* /Members/ stores all the Memebers in the program.
 
-For each member we save:
-* Required: First Name, Last Name, Phone Number
-* Optional: Date of Birth, Group, Parent Phone Number, School, Youth Movement, Grade, Financial Monitoring, Comments, Another Education
+The Groups collection contains only 1 document:
+* This document stores an array of objects, each object stores the group name & instructor name.
+
+For each member we store a different document that contains the following information:
+* Required: First Name, Last Name, Phone Number.
+* Optional: Date of Birth, Group, Parent Phone Number, School, Youth Movement, Grade, Financial Monitoring, Comments, Another Education.
 
 ## 4. Risk Management
 [![riskTable1.JPG](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable1.JPG)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable1.JPG)
