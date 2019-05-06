@@ -23,10 +23,10 @@ The goal of the SDS page is:
 ## 2. Hebetai Tichun
 
 ### **Architecture Diagrams**
-[![ArchitectureDiagrams.jpeg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/ArchitectureDiagrams.jpg)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/ArchitectureDiagrams.jpeg)
+![ArchitectureDiagrams.jpeg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/ArchitectureDiagrams.jpg)
 
 ### **Class Diagrams**
-[![classDiag.jpg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/classDiag.jpg)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/classDiag.jpg)
+![classDiag.jpg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/classDiag.jpg)
 
 ## 3. Persistence
 All the data will be saved on Firebase Database. Data store structure: 
@@ -41,5 +41,5 @@ For each member we store a different document that contains the following inform
 * Optional: Date of Birth, Group, Parent Phone Number, School, Youth Movement, Grade, Financial Monitoring, Comments, Another Education.
 
 ## 4. Risk Management
-[![riskTable1.JPG](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable1.JPG)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable1.JPG)
-[![riskTable2.JPG](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable2.JPG)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable2.JPG)
+![riskTable1.JPG](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable1.JPG) 
+![riskTable2.JPG](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/riskTable2.JPG)
