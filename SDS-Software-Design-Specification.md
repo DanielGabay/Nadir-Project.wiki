@@ -20,7 +20,7 @@ The goal of the SDS page is:
 | Display members list |Display members list ,by filtering wanted information(by group, by name). |
 
 
-## 2. Hebetai Tichun
+## 2. Architecture Diagrams
 
 ### **Architecture Diagrams**
 ![ArchitectureDiagrams.jpeg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/ArchitectureDiagrams.jpg)
