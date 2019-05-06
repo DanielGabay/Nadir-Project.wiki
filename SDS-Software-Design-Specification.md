@@ -1,8 +1,12 @@
 ## 1. Main Product Features & Use Cases
 
 ### **Introduction Document Goals**
-hi
-
+The goal of the SDS page is:
+1. simplize the software architecture .
+1. Preparation for writing the software.
+1. Help us to split tasks between team members.
+1. Help to choose data structure.
+1. predict the risk during the developing.
 ### **Use Cases**
 
 | Use Case       | Description|
