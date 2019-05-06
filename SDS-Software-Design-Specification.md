@@ -11,13 +11,13 @@ The goal of the SDS page is:
 
 | Use Case       | Description|
 | :--------------------- |:--------------| 
-| login| When the application starts, the Welcome screen will appear, which will include entering a user name, password and login button that will lead to the login screen.|
-| add member | This use case describes how the user filling the information about the new member to add. |
-| Search member | This use case describes how the user will search the members from the member list|
-| Update member | This use case describes how the user can update the information about a particular member. |
-| add Financial billing | This use case describes how the user can add a Personal payment or a group payment. |
-| payment tracking | This use case describes how the user can track a payment of a particular member |
-| display members list |This use case describes how the user view a member list of all the members or from a chosen group |
+| login| When the application starts, the login screen will appear. This page includes authentication by email & password. After successful login, the main page will be loaded.|
+| Add member | Add new member to data base by filling member information form. |
+| Search member | Search members by name, and display the results information on screen.|
+| Update member | Update information of specific member. |
+| Add Financial billing | Update payment for member |
+| Payment tracking | Display members payment information. |
+| Display members list |Display members list ,by filtering wanted information(by group, by name). |
 
 
 ## 2. Hebetai Tichun
