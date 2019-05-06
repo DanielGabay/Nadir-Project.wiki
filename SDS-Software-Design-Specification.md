@@ -23,7 +23,7 @@ The goal of the SDS page is:
 ## 2. Hebetai Tichun
 
 ### **Architecture Diagrams**
-[![ArchitectureDiagrams.jpeg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/ArchitectureDiagrams.jpeg)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/ArchitectureDiagrams.jpeg)
+[![ArchitectureDiagrams.jpeg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/ArchitectureDiagrams.jpg)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/ArchitectureDiagrams.jpeg)
 
 ### **Class Diagrams**
 [![classDiag.jpg](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/classDiag.jpg)](https://github.com/DanielGabay/Nadir-Project/blob/master/docs/classDiag.jpg)
