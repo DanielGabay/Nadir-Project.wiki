@@ -14,7 +14,7 @@
 * Creating a social framework for youth for leisure time.
 
 
-# About the project
+## About the project
 
 The project provides a Desktop app for the association. the main goal of the app is to organize the information of the association in a convenient manner. the information includes: information about the organization, list of all the members Organized by groups, Financial Monitoring about every member in the association and Graduates archive.  
 
