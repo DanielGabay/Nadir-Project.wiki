@@ -16,5 +16,6 @@
 
 ## About the project
 
-The project provides a Desktop app for the association. the main goal of the app is to organize the information of the association in a convenient manner. the information includes: information about the organization, list of all the members Organized by groups, Financial Monitoring about every member in the association and Graduates archive.  
-
+This project is developed as part of the requirements for a software engineering course at the software engineering department, Azrieli College of Engineering, Jerusalem, Israel.<br>
+Our project provides a cross platfrom (Windows,MAC & Linux) Desktop application for the "Nadir Project" association.<br>
+The main purpose of the application is to enable a convenient management of members in the organization using a firebase database.
